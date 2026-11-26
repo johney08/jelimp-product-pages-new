@@ -22,8 +22,8 @@ export async function onRequest({ request, params }) {
     "Join JELIMp — Connecting Businesses and People. " +
     "Join a community connecting enterprises, individuals and markets.";
 
-  const logo =
-    "https://jelimp-product-pages-new.pages.dev/adaptive-icon.png";
+    const logo =
+    "https://jelimp-product-pages-new.pages.dev/JELIMp_Official_Logo.png";
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
